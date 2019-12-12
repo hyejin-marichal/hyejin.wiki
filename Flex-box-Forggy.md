@@ -1,5 +1,6 @@
 # Flex box Forggy
 https://flexboxfroggy.com/#fr
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * justify-content
 * align-items
 * flex-direction
